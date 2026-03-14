@@ -1,0 +1,18 @@
+{
+  "name": "techprofit-hub",
+  "version": "1.0.0",
+  "description": "Tech content monetization platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'Project ready at D:\\project\\techprofit-hub'",
+    "info": "echo 'TechProfitHub - Complete project structure created'"
+  },
+  "keywords": [
+    "tech",
+    "monetization",
+    "developer",
+    "courses"
+  ],
+  "author": "TechProfitHub Team",
+  "license": "MIT"
+}

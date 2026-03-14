@@ -1,0 +1,6 @@
+@echo off
+cd /d "D:\project\techprofit-hub"
+echo Installing dependencies...
+call npm install --legacy-peer-deps
+echo Starting development server...
+call npm start
